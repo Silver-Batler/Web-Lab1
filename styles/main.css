@@ -1,0 +1,115 @@
+/* Шрифт с Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Viaoda+Libre&display=swap');
+/* Универсальный селектор - применяем ко всем элементам */
+* {
+    box-sizing: border-box; /* удобные границы и внутренние отступы */
+}
+
+/* Стили для всей страниц */
+body {
+    font-family: 'Viaoda Libre', sans-serif; /* Применяем скачанный шрифт */
+    font-size: 1.5em; /* Размер шрифта по умолчанию */
+    margin: 0; /* Убираем отступы по умолчанию у body */
+    padding: 0;
+}
+
+header {
+    border-bottom: 2px solid #a1a1a1;
+    padding-bottom: 10px;
+}
+
+/* Стилизуем контейнеры, чтобы они не растягивались на всю ширину */
+header, main, footer {
+    max-width: 900px; /* Максимальная ширина */
+    margin: 15px auto; /* 20px сверху/снизу, auto слева/справа (центрирует) */
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; /* равномерно по всей ширине */
+    padding: 0 50px;
+}
+
+/* Название компании */
+h1 {
+    font-family: 'Playfair Display', serif; /* Применяем скачанный шрифт */
+    font-weight: 900; /* Очень жирный шрифт */
+    font-size: 2.5em; /* Размер шрифта */
+    margin: 0; /* Убираем отступы по умолчанию у h1 */
+    color: black; /* Черный цвет текста */
+    text-align: center; /* Выравнивание по центру */
+}
+
+h2 {
+    font-family: 'Playfair Display', serif; /* Применяем скачанный шрифт */
+    font-weight: 900; /* Очень жирный шрифт */
+    font-size: 2em; /* Размер шрифта */
+    margin: 0; /* Убираем отступы по умолчанию у h1 */
+}
+
+h3 {
+    font-family: 'Playfair Display', serif; /* Применяем скачанный шрифт */
+    font-weight: 700; /* Жирный шрифт */
+    font-size: 1.5em; /* Размер шрифта */
+    margin: 0; /* Убираем отступы по умолчанию у h1 */
+    margin-bottom: 10px; /* Отступ снизу */
+}
+
+/* Параграфы, списки и таблицы*/
+p {
+    font-weight: 600; 
+}
+li {
+    font-weight: 600;
+}
+tr {
+    font-weight: 600; 
+}
+
+
+/* Ссылки */
+header a {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700; /* Жирный шрифт */
+    font-size: 1.8em; /* Размер шрифта */
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 6px;
+    display: inline-block; /* Чтобы ширина работала */
+    color: rgb(0, 0, 0); /* Белый цвет для ссылок */
+    text-decoration: none; /* Убираем подчеркивание */
+    
+}
+a:hover {
+    color: #868686; /* Цвет ссылки при наведении курсора */
+}
+
+/* Таблица */
+table {
+    width: 100%; /* Таблица на всю ширину родительского блока */
+    border-collapse: collapse; /* Убираем двойные рамки между ячейками */
+    margin-top: 20px;
+}
+
+/* Ячейки таблицы (и заголовки th, и обычные td) */
+th, td {
+    border: 1px solid #ccc; /* Серая рамка */
+    padding: 10px; /* Внутренний отступ */
+    text-align: left; /* Выравнивание текста по левому краю */
+}
+/* Заголовки таблицы */
+th {
+    background-color: #a1a1a1; /* Слегка серый фон */
+    font-weight: bold; /* Жирный шрифт */
+}
+
+/* Футер */
+footer {
+    background-color: black;
+    color: white;
+}
+/* Ссылки внутри футера должны быть белыми */
+footer a {
+    color: white;
+}
